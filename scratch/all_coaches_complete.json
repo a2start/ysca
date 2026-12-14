@@ -1,0 +1,387 @@
+{
+  "coach-kapil-pratap-singh": {
+    "id": "coach-kapil-pratap-singh",
+    "slug": "coach-kapil-pratap-singh",
+    "name": "Kapil Pratap Singh",
+    "role": "Head Coach &amp; Director of Cricket                                    &bull; Young Star Cricket Academy",
+    "badge": "10+ Years Professional Coaching &amp; Elite Player Mentorship",
+    "image": "assets/images/kps.jpg",
+    "bio": "Kapil Pratap Singh is listed as Head Coach in the Young Star Cricket Academy directory. The programme pages explain the academy’s published age pathways and cricket-learning topics.",
+    "philosophy": "",
+    "specializations": [
+      "Batting Mastery",
+      "Match Strategy",
+      "Player Mentorship",
+      "Game Temperament"
+    ],
+    "certs": [
+      {
+        "title": "Director of Cricket &amp; Head Coach",
+        "desc": "10+ Years Professional Coaching &amp; Elite Player Mentorship"
+      },
+      {
+        "title": "Dedicated Practice Facilities",
+        "desc": "Natural Turf &amp; Cement Nets • Video Biomechanics Analysis"
+      },
+      {
+        "title": "Focused Batch Discipline",
+        "desc": "Limited 12–15 Trainees Per Batch • Personalized Skill Tracking"
+      },
+      {
+        "title": "Academy Training Schedule",
+        "desc": "Tuesday to Sunday • Morning (6:30–9:00 AM) &amp; Evening (3:30–6:30 PM)"
+      }
+    ],
+    "milestones": [
+      "Head Coach &amp; Director of Cricket at YSCA Greater Noida",
+      "500+ Youth &amp; Competitive Tournament Trainees Developed",
+      "Specialist in Video Analysis, Strokeplay Mechanics &amp; Match Temperament",
+      "Oversees Selection for All Academy Competitive Match Squads"
+    ],
+    "programs": [
+      {
+        "title": "🏏 Senior Performance Program (15–19 Years)",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 Professional Coaching &amp; 1-on-1 Mentorship",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 Masterclass Net Practice &amp; Video Biomechanics",
+        "desc": "Intensive natural turf net sessions with video feedback, technical strokeplay analysis, and tactical match preparation."
+      }
+    ],
+    "booking_banner": "Book a complimentary skill evaluation trial session at YSCA Ground in Greater Noida to meet our Head Coach, evaluate technique on natural turf nets, and join the right competitive batch."
+  },
+  "coach-rajeev-gupta": {
+    "id": "coach-rajeev-gupta",
+    "slug": "coach-rajeev-gupta",
+    "name": "Mr. Rajeev Gupta",
+    "role": "Senior Cricket Coach — Under-19 &amp; Above Lead &bull; Young Star Cricket Academy",
+    "badge": "Senior Performance Pathway • State, District &amp; Club Trial Preparation",
+    "image": "assets/images/kps.jpg",
+    "bio": "Rajeev Gupta is listed on the Young Star Cricket Academy coaching team. Individual credentials are not presented where academy records have not published them.",
+    "philosophy": "",
+    "specializations": [
+      "Bowling Dynamics",
+      "Match Awareness",
+      "Coaching Guidance",
+      "Tactical Analysis"
+    ],
+    "certs": [
+      {
+        "title": "Under-19 &amp; Senior Lead Coach",
+        "desc": "Senior Performance Pathway • State, District &amp; Club Trial Preparation"
+      },
+      {
+        "title": "Specialist Bowling &amp; Tactical Dynamics",
+        "desc": "Fast Bowling Bio-Mechanics, Seam/Swing Control &amp; Spin Variations"
+      },
+      {
+        "title": "Targeted Match Net Practice",
+        "desc": "Dedicated Turf Practice Nets, Match Simulations &amp; Field Settings"
+      },
+      {
+        "title": "Senior Batch Timings",
+        "desc": "Tuesday to Sunday • Morning (6:30–9:00 AM) &amp; Evening (3:30–6:30 PM)"
+      }
+    ],
+    "milestones": [
+      "School National Under-16 Representative (Delhi)",
+      "Played Premier Division Times Shield Trophy (Mumbai)",
+      "6 Years Premier Division Playing Experience in Kolkata League",
+      "Lead Coach for YSCA Under-19 Competitive Tournament Squad"
+    ],
+    "programs": [
+      {
+        "title": "🏏 Junior Development Program (11–14 Years)",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 Senior Performance Program (15–19 Years)",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 Bowling Masterclass &amp; Match Simulation Sessions",
+        "desc": "Advanced seam, swing, and spin variations training on match-quality turf pitches with competitive field placement drills."
+      }
+    ],
+    "booking_banner": "Join specialized Under-19 pace &amp; spin bowling masterclasses, net practice sessions, and match simulation camps at YSCA Greater Noida."
+  },
+  "coach-suryabhan-singh": {
+    "id": "coach-suryabhan-singh",
+    "slug": "coach-suryabhan-singh",
+    "name": "Mr. Suryabhan Singh",
+    "role": "Cricket Coach &amp; Strength &amp; Conditioning Specialist                                    &bull; Young Star Cricket Academy",
+    "badge": "Junior Cricket Fundamentals • Batting &amp; Bowling Basics",
+    "image": "assets/images/kps.jpg",
+    "bio": "Suryabhan Singh is listed on the Young Star Cricket Academy coaching team. Individual credentials are not presented where academy records have not published them.",
+    "philosophy": "",
+    "specializations": [
+      "Strength &amp; Conditioning",
+      "Batting Drills",
+      "Agility &amp; Speed",
+      "Injury Prevention"
+    ],
+    "certs": [
+      {
+        "title": "Under-12 Lead Cricket Coach",
+        "desc": "Junior Cricket Fundamentals • Batting &amp; Bowling Basics"
+      },
+      {
+        "title": "IUSC Level 1 Certified Specialist",
+        "desc": "International Universities Strength &amp; Conditioning"
+      },
+      {
+        "title": "Youth Fitness &amp; Injury Prevention",
+        "desc": "Speed, Agility, Ladder Drills &amp; Core Deceleration Training"
+      },
+      {
+        "title": "Dedicated Training Batches",
+        "desc": "Morning &amp; Evening Batches • Structured Youth Fitness Regimes"
+      }
+    ],
+    "milestones": [
+      "Under-19 State Camp (Bihar Cricket Association)",
+      "Under-23 State Camp (Bihar Cricket Association)",
+      "Certified Strength &amp; Conditioning Specialist (IUSC Level 1)",
+      "Lead Youth Fitness Coach for 150+ Academy Trainees"
+    ],
+    "programs": [
+      {
+        "title": "🏏 Gym &amp; Fitness Center Program",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 Junior Development Program (11–14 Years)",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 Speed, Agility &amp; Strength Conditioning Workshops",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      }
+    ],
+    "booking_banner": "Experience dedicated Under-12 youth cricket fundamentals, speed-agility ladder drills, and physical fitness conditioning at YSCA Greater Noida."
+  },
+  "coach-manoj-gupta": {
+    "id": "coach-manoj-gupta",
+    "slug": "coach-manoj-gupta",
+    "name": "Mr. Manoj Gupta",
+    "role": "Cricket Coach — Under-16 &amp; Above Lead &bull; Young Star Cricket Academy",
+    "badge": "Advanced Technical Drills &amp; Middle-Order Batting Temperament",
+    "image": "assets/images/kps.jpg",
+    "bio": "Manoj Gupta is listed on the Young Star Cricket Academy coaching team. Individual credentials are not presented where academy records have not published them.",
+    "philosophy": "",
+    "specializations": [
+      "Footwork &amp; Balance",
+      "Bowling Actions",
+      "Net Discipline",
+      "Foundational Drills"
+    ],
+    "certs": [
+      {
+        "title": "Under-16 &amp; Above Lead Coach",
+        "desc": "Advanced Technical Drills &amp; Middle-Order Batting Temperament"
+      },
+      {
+        "title": "Match Pressure &amp; Scenario Training",
+        "desc": "Target Chase Simulations, Death-Overs Strategy &amp; Field Placement"
+      },
+      {
+        "title": "Turf Pitch Match Practice",
+        "desc": "Full-Length Practice Matches &amp; Turf Net Bowling Sessions"
+      },
+      {
+        "title": "Under-16 Academy Schedule",
+        "desc": "Regular Weekday Net Drills &amp; Weekend Competitive Matches"
+      }
+    ],
+    "milestones": [
+      "Inter-University Cricket Champion (CCS University)",
+      "Decade-Long Youth Cricket Mentorship &amp; Match Preparation Record",
+      "Specialist in Spin Bowling Tactics &amp; Footwork Discipline",
+      "Guided Multiple Batches to Inter-Academy Tournament Victories"
+    ],
+    "programs": [
+      {
+        "title": "🏏 Foundation Cricket Program (6–10 Years)",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 Junior Development Program (11–14 Years)",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 Daily Net Practice &amp; Technique Correction",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      }
+    ],
+    "booking_banner": "Master middle-order batting temperament, match-pressure chases, and spin footwork drills under coach Manoj Gupta at YSCA Greater Noida."
+  },
+  "coach-nayan-bhardwaj": {
+    "id": "coach-nayan-bhardwaj",
+    "slug": "coach-nayan-bhardwaj",
+    "name": "Mr. Nayan Bhardwaj",
+    "role": "Cricket Coach &amp; High-Performance Analyst                                    — Under-14 &amp; Above Lead &bull; Young Star Cricket Academy",
+    "badge": "Transition from Junior Tennis to Hard-Ball Leather Cricket",
+    "image": "assets/images/kps.jpg",
+    "bio": "Nayan Bhardwaj is listed on the Young Star Cricket Academy coaching team. Individual credentials are not presented where academy records have not published them.",
+    "philosophy": "",
+    "specializations": [
+      "Modern Strokeplay",
+      "Power Hitting",
+      "Ground Fielding",
+      "Video Analytics"
+    ],
+    "certs": [
+      {
+        "title": "Under-14 Lead Cricket Coach",
+        "desc": "Transition from Junior Tennis to Hard-Ball Leather Cricket"
+      },
+      {
+        "title": "Bachelor of Physical Education (B.P.Ed)",
+        "desc": "Formal Degree in Sports Science &amp; Athletic Development"
+      },
+      {
+        "title": "Modern Fielding &amp; Power Hitting Protocols",
+        "desc": "High-Catch Reflexes, Boundary Diving &amp; Bat Swing Bio-Mechanics"
+      },
+      {
+        "title": "Dedicated Practice Infrastructure",
+        "desc": "Natural Turf Practice Nets &amp; Video Technique Feedback"
+      }
+    ],
+    "milestones": [
+      "Under-23 State Representative (Arunachal Pradesh Cricket Association 2019–2020)",
+      "Graduate Degree in Sports Education — Bachelor of Physical Education (B.P.Ed)",
+      "Certified Modern Fielding &amp; Reflex Agility Coach",
+      "Specialist in Under-14 Leather Ball Transition &amp; Stroke Building"
+    ],
+    "programs": [
+      {
+        "title": "🏏 Senior Performance Program (15–19 Years)",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 Professional Coaching Program (Open Age &amp; Elite)",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 High-Intensity Fielding &amp; Boundary Defense Camps",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      }
+    ],
+    "booking_banner": "Elevate modern strokeplay, power hitting bio-mechanics, and elite boundary fielding reflexes under coach Nayan Bhardwaj at YSCA Greater Noida."
+  },
+  "coach-lokesh-bharti": {
+    "id": "coach-lokesh-bharti",
+    "slug": "coach-lokesh-bharti",
+    "name": "Mr. Lokesh Bharti",
+    "role": "Junior Cricket Coach — Under-10 Coaching Team &bull; Young Star Cricket Academy",
+    "badge": "Foundation Cricket Syllabus (Ages 5–10) • Soft &amp; Leather Ball",
+    "image": "assets/images/kps.jpg",
+    "bio": "Lokesh Bharti is listed on the Young Star Cricket Academy coaching team. Individual credentials are not presented where academy records have not published them.",
+    "philosophy": "",
+    "specializations": [
+      "Batting Resilience",
+      "Coaching Profile",
+      "Youth Grassroots",
+      "Game Psychology"
+    ],
+    "certs": [
+      {
+        "title": "Under-10 Lead Coaching Team",
+        "desc": "Foundation Cricket Syllabus (Ages 5–10) • Soft &amp; Leather Ball"
+      },
+      {
+        "title": "Fundamental Motor Skills &amp; Hand-Eye Coordination",
+        "desc": "Bat Grip, Balanced Stance, High Elbow &amp; Bowling Action Basics"
+      },
+      {
+        "title": "Safe &amp; Encouraging Environment",
+        "desc": "Small Batches (Max 12–15 Kids) • Certified Equipment Safety"
+      },
+      {
+        "title": "Grassroots Batch Schedule",
+        "desc": "Convenient Evening &amp; Weekend Morning Slots for School Students"
+      }
+    ],
+    "milestones": [
+      "Lead Grassroots Coach for YSCA Foundation Cricket Program",
+      "Trained 200+ Absolute Beginners into Confident Junior Players",
+      "Co-Coaches with Academy Coaching Staff for 1-on-1 Beginner Attention",
+      "Specialist in Hand-Eye Coordination, Fun Drills &amp; Team Spirit"
+    ],
+    "programs": [
+      {
+        "title": "🏏 Foundation Cricket Program (6–10 Years)",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 Junior Development Program (11–14 Years)",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 Cricket Leadership &amp; Match Psychology Seminars",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      }
+    ],
+    "booking_banner": "Introduce your child to the joy of cricket with age-appropriate motor skills, hand-eye coordination, and soft-ball drills at YSCA Greater Noida."
+  },
+  "coach-nikhil-yadav": {
+    "id": "coach-nikhil-yadav",
+    "slug": "coach-nikhil-yadav",
+    "name": "Mr. Nikhil Yadav",
+    "role": "Cricket Coach &amp; Youth Development Specialist                                    &bull; Young Star Cricket Academy",
+    "badge": "Age-Specific Batting Drills &amp; Bowling Accuracy Basics",
+    "image": "assets/images/kps.jpg",
+    "bio": "Mr. Nikhil Yadav is an inspiring youth coach at Young Star Cricket Academy who specializes in guiding budding cricketers through their first competitive steps. Known for his motivational coaching and dynamic drills, he cultivates enthusiasm, team spirit, and reliable basics in aspiring cricketers.",
+    "philosophy": "",
+    "specializations": [
+      "Hand-Eye Coordination",
+      "Fielding Reflexes",
+      "Positive Motivation",
+      "Team Synergy"
+    ],
+    "certs": [
+      {
+        "title": "Under-11 Coaching Team Mentor",
+        "desc": "Age-Specific Batting Drills &amp; Bowling Accuracy Basics"
+      },
+      {
+        "title": "Youth Sports Psychology &amp; Child Athletic Development",
+        "desc": "Verified Credential &bull; Young Star Cricket Academy"
+      },
+      {
+        "title": "Dynamic Fielding &amp; Reflex Training",
+        "desc": "Direct Hits, Quick Ground Pickups &amp; Slip Catching Drills"
+      },
+      {
+        "title": "Under-11 Batch Schedule",
+        "desc": "Regular Training Batches Tuesday to Sunday with Weekend Matches"
+      }
+    ],
+    "milestones": [
+      "Multi-Year Competitive Club Cricket in North India",
+      "Specialist Youth Development Coach with 100+ Trainees Mentored",
+      "Certified in Youth Sports Psychology &amp; Athletic Conditioning",
+      "Mentors Under-11 Trainees for Intra-Academy League Exposure"
+    ],
+    "programs": [
+      {
+        "title": "🏏 Foundation Cricket Program (6–10 Years)",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 Junior Development Program (11–14 Years)",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      },
+      {
+        "title": "🏏 Weekend Batches &amp; School Holiday Cricket Camps",
+        "desc": "Comprehensive training syllabus incorporating skill nets, video biomechanics feedback, and competitive match exposure."
+      }
+    ],
+    "booking_banner": "Build foundational match temperament, sharp fielding instincts, and positive sporting discipline in our Under-11 coaching batches at YSCA Greater Noida."
+  }
+}
