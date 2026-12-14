@@ -400,13 +400,15 @@
 
     .form {
       display: grid;
-      gap: 20px
+      gap: 20px;
+      min-width: 0
     }
 
     .twocol {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 15px
+      gap: 15px;
+      min-width: 0
     }
 
     .field {
@@ -1066,7 +1068,7 @@
           </div>
           <div class="panelbody">
             <div id="coach-form-card" class="card hidden"
-              style="margin-bottom:24px;border:1px solid #e2e8f0;padding:24px;border-radius:14px;background:#ffffff;box-shadow:0 4px 12px rgba(15,23,42,0.04);">
+              style="margin-bottom:24px;border:1px solid #e2e8f0;padding:24px;border-radius:14px;background:#ffffff;box-shadow:0 4px 12px rgba(15,23,42,0.04);max-width:100%;min-width:0;overflow:hidden;">
               <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
                 <div>
                   <h3 style="margin:0;font-size:1.25rem;color:#0f172a;" id="coach-form-title">Add New Coach</h3>
@@ -1081,15 +1083,15 @@
 
                 <!-- Coach Photo Selector & Library -->
                 <div
-                  style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:16px;margin-bottom:16px;">
+                  style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:16px;margin-bottom:4px;min-width:0;max-width:100%;overflow:hidden;">
                   <label style="font-weight:700;display:block;margin-bottom:8px;font-size:0.9rem;color:#1e293b;">Coach
                     Photo</label>
-                  <div style="display:flex;gap:18px;align-items:center;">
+                  <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;">
                     <div style="position:relative;">
                       <img id="coach-image-preview" src="/assets/images/kps.jpg" alt="Preview"
                         style="width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #3b82f6;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,0.08);">
                     </div>
-                    <div style="flex:1;">
+                    <div style="flex:1;min-width:220px;">
                       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
                         <button type="button" class="btn" id="btn-toggle-library"
                           style="font-size:12px;padding:5px 12px;">🖼️ Choose from Photo Library</button>
@@ -1101,20 +1103,20 @@
                       </div>
                       <input id="coach-image" placeholder="/assets/images/kps.jpg or full URL"
                         value="/assets/images/kps.jpg" required autocomplete="off"
-                        style="font-size:12px;padding:6px 10px;">
+                        style="font-size:12px;padding:6px 10px;width:100%;box-sizing:border-box;">
                       <span id="coach-upload-status" class="status" style="font-size:11px;"></span>
                     </div>
                   </div>
 
                   <!-- Collapsible Image Library Grid -->
                   <div id="coach-image-library" class="hidden"
-                    style="margin-top:14px;padding-top:12px;border-top:1px dashed #cbd5e1;">
-                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                    style="margin-top:14px;padding-top:12px;border-top:1px dashed #cbd5e1;min-width:0;max-width:100%;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;flex-wrap:wrap;">
                       <span style="font-size:11.5px;font-weight:600;color:#64748b;text-transform:uppercase;">Academy
                         Photos Library</span>
                       <span style="font-size:11px;color:#94a3b8;">Click any photo to select</span>
                     </div>
-                    <div id="coach-library-grid" style="display:flex;gap:10px;overflow-x:auto;padding-bottom:8px;">
+                    <div id="coach-library-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:10px;max-height:230px;overflow-y:auto;padding:4px;">
                     </div>
                   </div>
                 </div>
@@ -1699,6 +1701,13 @@
         }
       }
 
+      function toManagerPreviewUrl(url) {
+        if (!url) return '/assets/images/kps.jpg';
+        if (url.startsWith('assets/')) url = '/' + url;
+        if (url.startsWith('/api/updates/media/')) return url.replace('/api/updates/media/', '/api/manager/media/');
+        return url;
+      }
+
       function renderCoachLibraryGrid() {
         const grid = $('coach-library-grid');
         if (!grid) return;
@@ -1710,31 +1719,41 @@
           thumbWrap.style.flexDirection = 'column';
           thumbWrap.style.alignItems = 'center';
           thumbWrap.style.cursor = 'pointer';
-          thumbWrap.style.padding = '4px';
+          thumbWrap.style.padding = '6px 4px';
           thumbWrap.style.borderRadius = '8px';
           thumbWrap.style.background = '#ffffff';
           thumbWrap.style.border = '1px solid #e2e8f0';
-          thumbWrap.style.minWidth = '80px';
-          thumbWrap.style.flexShrink = '0';
+          thumbWrap.style.minWidth = '0';
           thumbWrap.style.transition = 'all 0.2s';
 
           const img = node('img', undefined);
-          img.src = imgItem.url;
+          img.src = imgItem.previewUrl || toManagerPreviewUrl(imgItem.url);
           img.alt = imgItem.name;
-          img.style.width = '60px';
-          img.style.height = '60px';
+          img.loading = 'lazy';
+          img.style.width = '56px';
+          img.style.height = '56px';
           img.style.borderRadius = '50%';
           img.style.objectFit = 'cover';
           img.style.border = '2px solid transparent';
+          img.onerror = () => {
+            if (imgItem.uploaded) {
+              thumbWrap.style.display = 'none';
+            } else {
+              img.src = '/assets/images/kps.jpg';
+            }
+          };
 
-          const label = node('span', imgItem.name.replace(/^(Mr.|Coach)s*/, ''), 'tiny');
+          const label = node('span', imgItem.name.replace(/^(Mr.|Coach)\s*/, ''), 'tiny');
           label.style.fontSize = '10px';
           label.style.textAlign = 'center';
           label.style.marginTop = '4px';
           label.style.whiteSpace = 'nowrap';
           label.style.overflow = 'hidden';
           label.style.textOverflow = 'ellipsis';
-          label.style.maxWidth = '75px';
+          label.style.maxWidth = '72px';
+          label.style.border = 'none';
+          label.style.padding = '0';
+          label.style.background = 'transparent';
 
           thumbWrap.append(img, label);
 
@@ -1750,7 +1769,7 @@
         if (!url) return;
         if (url.startsWith('assets/')) url = '/' + url;
         $('coach-image').value = url;
-        $('coach-image-preview').src = url;
+        $('coach-image-preview').src = toManagerPreviewUrl(url);
         $('coach-image-library').classList.add('hidden');
       }
 
@@ -1775,7 +1794,7 @@
           if (imgSrc.startsWith('assets/')) imgSrc = '/' + imgSrc;
 
           const avatar = node('img', undefined);
-          avatar.src = imgSrc;
+          avatar.src = toManagerPreviewUrl(imgSrc);
           avatar.alt = c.name;
           avatar.style.width = '52px';
           avatar.style.height = '52px';
@@ -1887,7 +1906,7 @@
         let img = c ? (c.image || '/assets/images/kps.jpg') : '/assets/images/kps.jpg';
         if (img.startsWith('assets/')) img = '/' + img;
         $('coach-image').value = img;
-        $('coach-image-preview').src = img;
+        $('coach-image-preview').src = toManagerPreviewUrl(img);
         $('coach-order').value = c ? c.sort_order || 1 : (coachesList.length + 1);
         $('coach-tags').value = c ? (Array.isArray(c.tags) ? c.tags.join(', ') : c.tags || '') : '';
         $('coach-bio').value = c ? c.bio || '' : '';
@@ -1901,7 +1920,7 @@
       $('coach-image')?.addEventListener('input', () => {
         let url = $('coach-image').value.trim();
         if (url.startsWith('assets/')) url = '/' + url;
-        $('coach-image-preview').src = url || '/assets/images/kps.jpg';
+        $('coach-image-preview').src = toManagerPreviewUrl(url || '/assets/images/kps.jpg');
       });
 
       $('btn-toggle-library')?.addEventListener('click', () => {
