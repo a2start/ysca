@@ -1870,8 +1870,17 @@
           actions.style.alignItems = 'center';
           actions.style.marginLeft = '12px';
 
+          const staticCoachSlugs = new Set([
+            'coach-kapil-pratap-singh', 'coach-rajeev-gupta', 'coach-suryabhan-singh',
+            'coach-manoj-gupta', 'coach-nayan-bhardwaj', 'coach-lokesh-bharti', 'coach-nikhil-yadav'
+          ]);
+          const cleanSlug = (c.slug || '').replace(/\.html$/i, '');
           const viewBtn = node('a', '↗ View', 'btn');
-          viewBtn.href = '/' + (c.slug || 'coach');
+          viewBtn.href = 'https://youngstarcricketacademy.com/' + (
+            cleanSlug && staticCoachSlugs.has(cleanSlug)
+              ? cleanSlug
+              : ('coach-detail?slug=' + encodeURIComponent(cleanSlug || c.id || ''))
+          );
           viewBtn.target = '_blank';
           viewBtn.style.padding = '4px 10px';
           viewBtn.style.fontSize = '12px';

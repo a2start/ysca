@@ -1147,9 +1147,41 @@
 
 <script>
 (function(){
-  // Check if live dynamic coaches are available from /api/coaches
-  fetch('/api/coaches')
-    .then(function(res){ return res.json(); })
+  var STATIC_SLUGS = {
+    'coach-kapil-pratap-singh': true,
+    'coach-rajeev-gupta': true,
+    'coach-suryabhan-singh': true,
+    'coach-manoj-gupta': true,
+    'coach-nayan-bhardwaj': true,
+    'coach-lokesh-bharti': true,
+    'coach-nikhil-yadav': true
+  };
+  var REMOTE_ORIGIN = 'https://ysca.pages.dev';
+  var usedRemote = false;
+
+  function loadCoachesData() {
+    return fetch('/api/coaches')
+      .then(function(res){ return res.json(); })
+      .then(function(data){
+        if (data && data.source === 'db') return data;
+        if (!location.hostname.endsWith('.pages.dev')) {
+          usedRemote = true;
+          return fetch(REMOTE_ORIGIN + '/api/coaches')
+            .then(function(r){ return r.json(); })
+            .catch(function(){ return data; });
+        }
+        return data;
+      })
+      .catch(function(){
+        if (!location.hostname.endsWith('.pages.dev')) {
+          usedRemote = true;
+          return fetch(REMOTE_ORIGIN + '/api/coaches').then(function(r){ return r.json(); });
+        }
+        return null;
+      });
+  }
+
+  loadCoachesData()
     .then(function(data){
       if(!data || !Array.isArray(data.coaches) || !data.coaches.length) return;
       var container = document.getElementById('coaches-roster-container');
@@ -1161,15 +1193,21 @@
           return '<span class="coach-pill-tag"><i class="fas fa-check text-warning me-1"></i> ' + escapeHtml(t) + '</span>';
         }).join('');
         
-        var profileUrl = coach.slug ? (coach.slug.endsWith('.html') ? coach.slug : coach.slug) : 'coach';
+        var cleanSlug = coach.slug ? coach.slug.replace(/\.html$/i, '') : '';
+        var profileUrl = cleanSlug && STATIC_SLUGS[cleanSlug]
+          ? cleanSlug
+          : ('coach-detail?slug=' + encodeURIComponent(cleanSlug || coach.id || ''));
         var trialUrl = 'contact?subject=' + encodeURIComponent('Trial Session with Coach ' + coach.name);
         var imgSrc = coach.image || 'assets/images/kps.jpg';
+        if (usedRemote && imgSrc.indexOf('/api/updates/media/') === 0) {
+          imgSrc = REMOTE_ORIGIN + imgSrc;
+        }
 
         return '<div class="coach-roster-card" data-aos="fade-up" data-aos-duration="900">' +
           '<div class="coach-card-row">' +
             '<div class="coach-card-media">' +
               '<div class="coach-card-avatar">' +
-                '<img src="' + escapeHtml(imgSrc) + '" alt="' + escapeHtml(coach.name) + '" loading="lazy">' +
+                '<img src="' + escapeHtml(imgSrc) + '" alt="' + escapeHtml(coach.name) + '" loading="lazy" onerror="this.src=\'/assets/images/kps.jpg\'">' +
               '</div>' +
               badgeHtml +
             '</div>' +

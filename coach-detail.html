@@ -1751,5 +1751,87 @@
     <script src="assets/js/plugins/slick.min.js"></script>
     <script src="assets/js/plugins/aos.js"></script>
     <script src="assets/js/theme.js"></script>
+    <script>
+    (function(){
+      var params = new URLSearchParams(window.location.search);
+      var targetSlug = (params.get('slug') || params.get('id') || '').replace(/\.html$/i, '').trim();
+      if (!targetSlug) return;
+
+      var REMOTE_ORIGIN = 'https://ysca.pages.dev';
+      var usedRemote = false;
+
+      function loadCoaches() {
+        return fetch('/api/coaches')
+          .then(function(r){ return r.json(); })
+          .then(function(d){
+            if (d && d.source === 'db') return d;
+            if (!location.hostname.endsWith('.pages.dev')) {
+              usedRemote = true;
+              return fetch(REMOTE_ORIGIN + '/api/coaches').then(function(r){ return r.json(); }).catch(function(){ return d; });
+            }
+            return d;
+          })
+          .catch(function(){
+            if (!location.hostname.endsWith('.pages.dev')) {
+              usedRemote = true;
+              return fetch(REMOTE_ORIGIN + '/api/coaches').then(function(r){ return r.json(); });
+            }
+            return null;
+          });
+      }
+
+      loadCoaches().then(function(data){
+        if (!data || !Array.isArray(data.coaches)) return;
+        var coach = data.coaches.find(function(c){
+          return c.slug === targetSlug || c.id === targetSlug;
+        });
+        if (!coach) return;
+
+        document.title = coach.name + ' | ' + (coach.badge || 'Coach') + ' | Young Star Cricket Academy';
+        var imgSrc = coach.image || 'assets/images/kps.jpg';
+        if (usedRemote && imgSrc.indexOf('/api/updates/media/') === 0) {
+          imgSrc = REMOTE_ORIGIN + imgSrc;
+        }
+
+        var setText = function(sel, val){ var el = document.querySelector(sel); if (el && val) el.textContent = val; };
+        setText('.pro-breadcrumb span', coach.name);
+        setText('.pro-hero-name', coach.name);
+        setText('.coach-tag-name', coach.name);
+        setText('.coach-tag-sub', coach.badge || 'Academy Coach');
+        setText('.philosophy-author-name', coach.name);
+        setText('.philosophy-author-title', coach.role);
+        setText('.bento-bio-text p', coach.bio);
+
+        var tagEl = document.querySelector('.pro-hero-tag');
+        if (tagEl && coach.badge) tagEl.innerHTML = '<i class="fas fa-shield-alt"></i> ' + escapeHtml(coach.badge);
+
+        var roleEl = document.querySelector('.pro-hero-role');
+        if (roleEl) roleEl.innerHTML = '<i class="fas fa-award"></i> ' + escapeHtml(coach.role) + ' <span class="academy-label">&bull; Young Star Cricket Academy</span>';
+
+        var summaryEl = document.querySelector('.pro-hero-summary');
+        if (summaryEl && coach.bio) summaryEl.textContent = coach.bio;
+
+        var portraitImg = document.querySelector('.pro-portrait-box img');
+        if (portraitImg) { portraitImg.src = imgSrc; portraitImg.alt = coach.name; }
+
+        var philImg = document.querySelector('.philosophy-author-avatar');
+        if (philImg) { philImg.src = imgSrc; philImg.alt = coach.name; }
+
+        var trialBtn = document.querySelector('.btn-pro-gold');
+        if (trialBtn) trialBtn.href = 'contact?subject=' + encodeURIComponent('Trial Session with ' + coach.name);
+
+        var specGrid = document.querySelector('.spec-grid-cards');
+        if (specGrid && Array.isArray(coach.tags) && coach.tags.length) {
+          specGrid.innerHTML = coach.tags.map(function(t){
+            return '<div class="spec-card-item"><div class="spec-card-icon"><i class="fas fa-check-circle"></i></div><div class="spec-card-text"><h5>' + escapeHtml(t) + '</h5><p>Core academy training focus</p></div></div>';
+          }).join('');
+        }
+      }).catch(function(e){ console.warn('Coach detail hydration skipped:', e); });
+
+      function escapeHtml(s){
+        return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      }
+    })();
+    </script>
 </body>
 </html>
