@@ -1189,7 +1189,7 @@
                   '<i class="fas fa-id-badge"></i> View Full Profile' +
                 '</a>' +
                 '<a href="' + escapeHtml(trialUrl) + '" class="coach-trial-btn">' +
-                  '<i class="far fa-calendar-alt"></i> Book Trial With ' + escapeHtml(coach.name.replace(/^(Mr.|Coach)s*/, '')) +
+                  '<i class="far fa-calendar-alt"></i> Book Trial With ' + escapeHtml(coach.name.replace(/^(Mr\.|Coach)\s*/i, '')) +
                 '</a>' +
               '</div>' +
             '</div>' +

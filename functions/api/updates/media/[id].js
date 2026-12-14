@@ -11,7 +11,7 @@ export async function onRequestGet({ request, env, params }) {
     EXISTS(SELECT 1 FROM ysca_updates u WHERE u.media_id=m.id
       AND u.status='published' AND u.visibility='public' AND u.category != 'fee'
       AND (u.publish_website=1 OR u.whatsapp_groups LIKE '%__socials__%'))
-    OR EXISTS(SELECT 1 FROM ysca_coaches c WHERE c.image=('/api/updates/media/' || m.id) AND c.active=1)
+    OR EXISTS(SELECT 1 FROM ysca_coaches c WHERE c.image=('/api/updates/media/' || m.id) AND c.is_active=1)
   )`).bind(id).first();
   if (!row) return json({ error: 'Not found' }, 404);
   const file = row.object_key.startsWith('cloudinary:') ?
