@@ -32,6 +32,7 @@ export async function onRequestGet({ request, env }) {
             name: 'Uploaded Photo (' + r.id.slice(0, 8) + ')',
             file: r.object_key,
             url: '/api/updates/media/' + r.id,
+            previewUrl: '/api/manager/media/' + r.id,
             uploaded: true
           });
         });
